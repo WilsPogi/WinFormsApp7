@@ -35,44 +35,49 @@ Partial Class FrmLogin
         ' lblTitle
         ' 
         lblTitle.AutoSize = True
-        lblTitle.Font = New Font("Segoe UI", 14F)
-        lblTitle.Location = New Point(348, 9)
+        lblTitle.Font = New Font("Segoe UI", 16.2F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        lblTitle.Location = New Point(435, 35)
+        lblTitle.Margin = New Padding(4, 0, 4, 0)
         lblTitle.Name = "lblTitle"
-        lblTitle.Size = New Size(80, 32)
+        lblTitle.Size = New Size(99, 38)
         lblTitle.TabIndex = 0
         lblTitle.Text = "Log In"
         ' 
         ' txtUser
         ' 
-        txtUser.Location = New Point(335, 132)
+        txtUser.Location = New Point(419, 165)
+        txtUser.Margin = New Padding(4, 4, 4, 4)
         txtUser.Name = "txtUser"
-        txtUser.Size = New Size(125, 27)
+        txtUser.Size = New Size(164, 32)
         txtUser.TabIndex = 1
         ' 
         ' txtPass
         ' 
-        txtPass.Location = New Point(335, 192)
+        txtPass.Location = New Point(419, 240)
+        txtPass.Margin = New Padding(4, 4, 4, 4)
         txtPass.Name = "txtPass"
-        txtPass.Size = New Size(132, 27)
+        txtPass.Size = New Size(164, 32)
         txtPass.TabIndex = 2
         ' 
         ' chkShow
         ' 
         chkShow.AutoSize = True
-        chkShow.Location = New Point(335, 225)
+        chkShow.Location = New Point(419, 281)
+        chkShow.Margin = New Padding(4, 4, 4, 4)
         chkShow.Name = "chkShow"
-        chkShow.Size = New Size(132, 24)
+        chkShow.Size = New Size(164, 29)
         chkShow.TabIndex = 3
         chkShow.Text = "Show Password"
         chkShow.UseVisualStyleBackColor = True
         ' 
         ' btnLogin
         ' 
-        btnLogin.BackColor = Color.LightGray
+        btnLogin.BackColor = Color.WhiteSmoke
         btnLogin.Font = New Font("Segoe UI", 12F)
-        btnLogin.Location = New Point(335, 255)
+        btnLogin.Location = New Point(419, 319)
+        btnLogin.Margin = New Padding(4, 4, 4, 4)
         btnLogin.Name = "btnLogin"
-        btnLogin.Size = New Size(125, 44)
+        btnLogin.Size = New Size(156, 55)
         btnLogin.TabIndex = 4
         btnLogin.Text = "Login"
         btnLogin.UseVisualStyleBackColor = False
@@ -80,9 +85,10 @@ Partial Class FrmLogin
         ' lnkSignUp
         ' 
         lnkSignUp.AutoSize = True
-        lnkSignUp.Location = New Point(348, 302)
+        lnkSignUp.Location = New Point(419, 392)
+        lnkSignUp.Margin = New Padding(4, 0, 4, 0)
         lnkSignUp.Name = "lnkSignUp"
-        lnkSignUp.Size = New Size(110, 20)
+        lnkSignUp.Size = New Size(141, 25)
         lnkSignUp.TabIndex = 5
         lnkSignUp.TabStop = True
         lnkSignUp.Text = "Create Account"
@@ -90,26 +96,29 @@ Partial Class FrmLogin
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Location = New Point(255, 139)
+        Label1.Location = New Point(319, 174)
+        Label1.Margin = New Padding(4, 0, 4, 0)
         Label1.Name = "Label1"
-        Label1.Size = New Size(78, 20)
+        Label1.Size = New Size(101, 25)
         Label1.TabIndex = 6
         Label1.Text = "Username:"
         ' 
         ' Label2
         ' 
         Label2.AutoSize = True
-        Label2.Location = New Point(260, 199)
+        Label2.Location = New Point(325, 249)
+        Label2.Margin = New Padding(4, 0, 4, 0)
         Label2.Name = "Label2"
-        Label2.Size = New Size(73, 20)
+        Label2.Size = New Size(95, 25)
         Label2.TabIndex = 7
         Label2.Text = "Password:"
         ' 
         ' FrmLogin
         ' 
-        AutoScaleDimensions = New SizeF(8F, 20F)
+        AutoScaleDimensions = New SizeF(10F, 25F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(800, 450)
+        AutoSize = True
+        ClientSize = New Size(1000, 562)
         Controls.Add(Label2)
         Controls.Add(Label1)
         Controls.Add(lnkSignUp)
@@ -118,7 +127,12 @@ Partial Class FrmLogin
         Controls.Add(txtPass)
         Controls.Add(txtUser)
         Controls.Add(lblTitle)
+        Font = New Font("Segoe UI", 11F)
+        FormBorderStyle = FormBorderStyle.FixedSingle
+        Margin = New Padding(4, 4, 4, 4)
+        MaximizeBox = False
         Name = "FrmLogin"
+        StartPosition = FormStartPosition.CenterScreen
         Text = "Form1"
         ResumeLayout(False)
         PerformLayout()
